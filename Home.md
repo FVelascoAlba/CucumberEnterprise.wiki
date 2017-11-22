@@ -1,4 +1,5 @@
 Welcome to the CucumberEnterprise wiki!
+
 The Functional Requirements2 that the software should at least3 cover the server are:
 • SFR.01. It should support the addition of new songs and albums with their corresponding prices to be purchased individually as in the album in which have been published.
 • SFR.02. It should support the modification of the metadata of the songs, as well as the price
