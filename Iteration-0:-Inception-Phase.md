@@ -8,6 +8,8 @@ The project is going to be divided into iterations where the deliver day of each
 ![Iterations](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/f290e4d1918e40a05827d9a1a52816b0.png)
 
 The estimated cost of the project is: 
+
+
 ![budget](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/fcfe618b6fcebdafdead523711cc1b85.png)
 
 ![expenses](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/4ba61e2da7ddef80c699d0766335002f.png)
