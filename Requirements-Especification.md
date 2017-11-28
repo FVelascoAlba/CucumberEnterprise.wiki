@@ -1,4 +1,4 @@
-The Functional Requirements that the Server Software will cover are:  
+**The Functional Requirements that the Server Software will cover are:**  
 
 
 • SFR.01. It should support the addition of new songs and albums with their corresponding prices to be purchased individually as in the album in which have been published. 
@@ -19,7 +19,7 @@ The Functional Requirements that the Server Software will cover are:
 
 
 
-On the other hand, the client will cover following functional requirements:
+**On the other hand, the client will cover following functional requirements:**
 
   
 • CFR.1. It should allow the management and the creation and login of users. 
