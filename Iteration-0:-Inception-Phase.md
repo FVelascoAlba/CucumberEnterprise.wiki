@@ -5,6 +5,8 @@ In order to assure the proper development of our software, the directive will se
 The delivery of the project is set since the beginning, so the employees can adjust their working day to finish the project in the time given.
 The project is going to be divided into iterations where the deliver day of each one is stipulated. Each iteration is delivered in the indicated day. 
 
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/d241dc2fff5ce43f354b63d3d2826118.png)
+
 
 The estimated cost of the project is: 
 
