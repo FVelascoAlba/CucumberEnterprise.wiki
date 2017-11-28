@@ -21,6 +21,10 @@ The Functional Requirements that the Server Software will cover are:
 
 
 
+
+
+
+
 On the other hand, the client will cover following functional requirements:
 
   
