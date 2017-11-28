@@ -19,30 +19,30 @@ The main functionalities of the application are:
 
 SERVER USE CASES: 
 
-UC 1: Add new songs and albums
+UC 1: Manage Songs and Albums
 
-UC 2: Modify data of songs
+UC 2: Search songs by album, artists or title
 
-UC 3: Delete songs and albums 
+UC 3: Manage users (Creation and deletion)
 
-UC 4: Search songs by album, artists or title
+UC 4: Acquire products
 
-UC 5: Creation of users
-
-UC 6: Purchase of products
-
-UC 7: Delete users
-
-UC 8: Send messages to users 
-
+UC 5: Send messages to users 
 
 CLIENT USE CASES: 
 
-UC 9: Management of users
+UC 6: Manage users
 
-UC 10: Acquisition of products
+UC 7: Acquire products
 
-UC 11: Playback songs and albums
+UC 8: Playback songs and albums
 
-UC 12: Manage lists of songs
+UC 9: Manage lists of songs
 
+
+
+
+
+https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/8c449855aa481d6060774249baa984e9.png
+
+https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/16df4c10cb63d84ed3544df4b8132c8b.png
