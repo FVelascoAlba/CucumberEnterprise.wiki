@@ -5,7 +5,6 @@ In order to assure the proper development of our software, the directive will se
 The delivery of the project is set since the beginning, so the employees can adjust their working day to finish the project in the time given.
 The project is going to be divided into iterations where the deliver day of each one is stipulated. Each iteration is delivered in the indicated day. 
 
-![Iterations](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/f290e4d1918e40a05827d9a1a52816b0.png)
 
 The estimated cost of the project is: 
 
@@ -43,6 +42,6 @@ UC 9: Manage lists of songs
 
 
 
-https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/8c449855aa481d6060774249baa984e9.png
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/8c449855aa481d6060774249baa984e9.png)
 
-https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/16df4c10cb63d84ed3544df4b8132c8b.png
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/16df4c10cb63d84ed3544df4b8132c8b.png)
