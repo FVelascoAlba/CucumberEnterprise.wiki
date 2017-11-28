@@ -5,7 +5,7 @@ In order to assure the proper development of our software, the directive will se
 The delivery of the project is set since the beginning, so the employees can adjust their working day to finish the project in the time given.
 The project is going to be divided into iterations where the deliver day of each one is stipulated. Each iteration is delivered in the indicated day. 
 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/d241dc2fff5ce43f354b63d3d2826118.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/8ffb50f12091fbf05b8397a399015582.png)
 
 
 The estimated cost of the project is: 
@@ -13,8 +13,7 @@ The estimated cost of the project is:
 
 ![budget](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/fcfe618b6fcebdafdead523711cc1b85.png)
 
-![expenses](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/4ba61e2da7ddef80c699d0766335002f.png)
-
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/4ec2f3d8389dbf119b781c88c89bec00.png)
 
 The main functionalities of the application are: 
 
@@ -44,6 +43,5 @@ UC 9: Manage lists of songs
 
 
 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/8c449855aa481d6060774249baa984e9.png)
-
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/16df4c10cb63d84ed3544df4b8132c8b.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/c533b842b4da1f4449b7ef17ff670112.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/1ca3466f5ecf8c0bdb1cdbd43995016d.png)
