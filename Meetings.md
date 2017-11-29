@@ -44,7 +44,9 @@ Assistance:
 * Ayse Ezgi Iscioglu
 * Amanda Sánchez García
 * Fernando Vallejo Banegas
-* Fernando Velasco Alba Meeting with the product owner.
+* Fernando Velasco Alba 
+
+Meeting with the product owner.
 
 
 **Meeting 29 11 17 (11:30):**
