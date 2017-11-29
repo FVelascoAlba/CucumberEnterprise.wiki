@@ -43,5 +43,5 @@ UC 9: Manage lists of songs
 
 
 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/c533b842b4da1f4449b7ef17ff670112.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/85cd7fa2ba295ccb08b390fdb8f67a68.png)
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/cf4eb8f70de866985e5faccb8695f2cd.png)
