@@ -25,7 +25,12 @@ Assistance:
 * Fernando Vallejo Banegas
 * Fernando Velasco Alba
 
+First of all the meetings.
 We conclude that it will be working day all the week except the weekends.
+We configured Git in Eclipse in order to do commits in GitHub.
+We established the salary of each member of the team, and also the cost for each iteration.
+We redacted some of the defined processes in the project.
+We did the uses case diagrams.
 
 
 **Meeting 23/11/17:**
@@ -36,6 +41,7 @@ Assistance:
 * Fernando Vallejo Banegas
 * Fernando Velasco Alba
 
+We continued with the diagrams and the defined processes
 
 **Meeting 28/11/17:**
 
@@ -46,8 +52,9 @@ Assistance:
 * Fernando Vallejo Banegas
 * Fernando Velasco Alba 
 
-Meeting with the product owner.
-
+Meeting with the product owner, which asked us to show him what we have done.
+He said to us that we have to do more things, and we have to change others, for example the iterations, the cost
+of the iterations or the Maven project.
 
 **Meeting 29 11 17 (11:30):**
 
@@ -59,6 +66,8 @@ Assistance:
 * Fernando Velasco
 
 Meeting to correct the things that product owner said were wrong.
+We changed the use case diagrams for the client and the server.
+We created the class diagram for the product, and the class diagrams for every use case.
 
 
 **Meeting 29 11 17 (17:30):**
@@ -69,3 +78,6 @@ Assistance:
 * Amanda Sánchez 
 * Fernando Vallejo 
 * Fernando Velasco
+
+We created the Maven project with each of the iterations that we had.
+We changed some aspects of the webpage.
