@@ -1,4 +1,7 @@
-In the first iteration, we begin the elaboration phase of the project. 
+**ITERATION 1**
 
-Here, we develop the first use case: Add new songs and albums, which is a server use case.
+The first iteration of the elaboration phase is corresponded to the Use Case _Manage Songs and Albums_
+The main objective of this use case is to allow the administrator to add or delete songs and albums, as well as modify the data of them. 
+
+
 
