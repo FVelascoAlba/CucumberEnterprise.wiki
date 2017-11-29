@@ -6,3 +6,11 @@ The main objective of this use case is to allow the administrator to add or dele
 
 
 
+**ITERATION 2**
+
+The second iteration is corresponded to the Use Case _Manage Users_
+
+The objective of the use case is to allow the administrator to add or delete users, besides modifying their data.
+
+
+
