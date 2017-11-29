@@ -11,9 +11,8 @@ The project is going to be divided into iterations where the deliver day of each
 The estimated cost of the project is: 
 
 
-![budget](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/fcfe618b6fcebdafdead523711cc1b85.png)
-
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/4ec2f3d8389dbf119b781c88c89bec00.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/85cd7fa2ba295ccb08b390fdb8f67a68.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/956be22a646c2852e6a16bd945ef06b2.png)
 
 The main functionalities of the application are: 
 
@@ -43,5 +42,3 @@ UC 9: Manage lists of songs
 
 
 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/85cd7fa2ba295ccb08b390fdb8f67a68.png)
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/956be22a646c2852e6a16bd945ef06b2.png)
