@@ -31,6 +31,7 @@ We configured Git in Eclipse in order to do commits in GitHub.
 We established the salary of each member of the team, and also the cost for each iteration.
 We redacted some of the defined processes in the project.
 We did the uses case diagrams.
+We created the Gantt diagram.
 
 
 **Meeting 23/11/17:**
@@ -68,6 +69,7 @@ Assistance:
 Meeting to correct the things that product owner said were wrong.
 We changed the use case diagrams for the client and the server.
 We created the class diagram for the product, and the class diagrams for every use case.
+We modified the iterations and use cases, and the Gantt diagram.
 
 
 **Meeting 29 11 17 (17:30):**
