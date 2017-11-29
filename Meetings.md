@@ -42,7 +42,7 @@ Assistance:
 * Fernando Vallejo Banegas
 * Fernando Velasco Alba
 
-We continued with the diagrams and the defined processes
+We continued with the diagrams and the definition of processes
 
 **Meeting 28/11/17:**
 
