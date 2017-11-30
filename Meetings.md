@@ -88,19 +88,20 @@ We changed some aspects of the webpage.
 **Meeting with Product Owner 30/11/17**
 
 Assistance:
-Amanda Sanchez Garcia
-Fernando Vallejo Banegas
+
+* Amanda Sánchez 
+* Fernando Vallejo 
 
 Emergency meeting with Product Owner in order to solve some doubts about the project. 
 
 **Meeting 30/11/17 16:00**
 
 Assistance: 
-Moises Crespo Muñoz
-Amanda Sanchez Garcia
-Fernando Vallejo Banegas
-Fernando Velasco Alba
 
+* Moisés Crespo 
+* Amanda Sánchez 
+* Fernando Vallejo 
+* Fernando Velasco
 
 In this meeting we edited the Configuration Management Plan, including the different versions that our project will have and how the required changes by the Product Owner are approved.  
 We also dealt with some problems related to Maven and Github. 
