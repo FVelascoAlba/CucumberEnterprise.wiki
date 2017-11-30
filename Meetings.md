@@ -57,7 +57,7 @@ Meeting with the product owner, which asked us to show him what we have done.
 He said to us that we have to do more things, and we have to change others, for example the iterations, the cost
 of the iterations or the Maven project.
 
-**Meeting 29 11 17 (11:30):**
+**Meeting 29/11/17 (11:30):**
 
 Assistance:
 
@@ -72,7 +72,7 @@ We created the class diagram for the product, and the class diagrams for every u
 We modified the iterations and use cases, and the Gantt diagram.
 
 
-**Meeting 29 11 17 (17:30):**
+**Meeting 29/11/17 (17:30):**
 
 Assistance: 
 
@@ -83,3 +83,15 @@ Assistance:
 
 We created the Maven project with each of the iterations that we had.
 We changed some aspects of the webpage.
+
+
+
+**Meeting 30/11/17:**
+
+Assistance:
+
+* Moisés Crespo 
+* Amanda Sánchez 
+* Fernando Vallejo 
+* Fernando Velasco
+
