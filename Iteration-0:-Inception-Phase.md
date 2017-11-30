@@ -5,14 +5,14 @@ In order to assure the proper development of our software, the directive will se
 The delivery of the project is set since the beginning, so the employees can adjust their working day to finish the project in the time given.
 The project is going to be divided into iterations where the deliver day of each one is stipulated. Each iteration is delivered in the indicated day. 
 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/8ffb50f12091fbf05b8397a399015582.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/78e237a864f3f01fec5a8aa1db57713e.png)
 
 
 The estimated cost of the project is: 
 
 
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/85cd7fa2ba295ccb08b390fdb8f67a68.png)
-![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/956be22a646c2852e6a16bd945ef06b2.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/2cf567c81bd331605e28fd312caef9cb.png)
 
 The main functionalities of the application are: 
 
