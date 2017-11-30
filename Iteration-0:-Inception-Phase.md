@@ -12,6 +12,7 @@ The estimated cost of the project is:
 
 
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/85cd7fa2ba295ccb08b390fdb8f67a68.png)
+
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/2cf567c81bd331605e28fd312caef9cb.png)
 
 The main functionalities of the application are: 
