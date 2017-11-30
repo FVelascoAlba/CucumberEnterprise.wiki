@@ -85,7 +85,7 @@ We created the Maven project with each of the iterations that we had.
 We changed some aspects of the webpage.
 
 
-**Meeting with Product Owner**
+**Meeting with Product Owner 30/11/17**
 
 Assistance:
 Amanda Sanchez Garcia
