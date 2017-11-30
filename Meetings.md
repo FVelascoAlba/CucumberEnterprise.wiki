@@ -95,3 +95,4 @@ Assistance:
 * Fernando Vallejo 
 * Fernando Velasco
 
+We modified the configuration management.
