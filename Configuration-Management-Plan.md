@@ -36,6 +36,7 @@ The format of the versioning for this project will be the following: Major.Minor
 **6. PLANNED ACTIVITIES, AGENDA AND RESOURCES**
 
 The Organization have planned the following deliverables for each iteration and the members in charge:
+
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/iteration_0/dad27dfca83cf1c6dcde555a0502e038.png)
 
 
