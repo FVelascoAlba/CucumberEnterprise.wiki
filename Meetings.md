@@ -85,14 +85,23 @@ We created the Maven project with each of the iterations that we had.
 We changed some aspects of the webpage.
 
 
-
-**Meeting 30/11/17:**
+**Meeting with Product Owner**
 
 Assistance:
+Amanda Sanchez Garcia
+Fernando Vallejo Banegas
 
-* Moisés Crespo 
-* Amanda Sánchez 
-* Fernando Vallejo 
-* Fernando Velasco
+Emergency meeting with Product Owner in order to solve some doubts about the project. 
 
-We modified the configuration management.
+**Meeting 30/11/17 16:00**
+
+Assistance: 
+Moises Crespo Muñoz
+Amanda Sanchez Garcia
+Fernando Vallejo Banegas
+Fernando Velasco Alba
+
+
+In this meeting we edited the Configuration Management Plan, including the different versions that our project will have and how the required changes by the Product Owner are approved.  
+We also dealt with some problems related to Maven and Github. 
+
