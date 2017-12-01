@@ -47,7 +47,7 @@ There is not an exact time to make changes to the project, the organization will
 This plan will be reviewed at the beginning of each phase, modified if necessary, approved by the director and project manager and distributed to every member.
 
 
-**8. Versions**
+**8. VERSIONS**
 
 There are the following iterations in the project which include different versions. The organization cannot preview the errors which are going to appear in every version. In some iterations, there are two use cases instead of one, but the version for both of them will be the same because the organization considers that they are the same.
 
@@ -84,14 +84,14 @@ There are the following iterations in the project which include different versio
 		Use cases 6 & 11. Versions: 1.8.0 → 1.8.6
 
 
-**9. Changes Configuration**
+**9. CHANGES CONFIGURATION**
 
 When the project owner wants to propose something to be done, he asks to the director to the project if that can be done. The director needs to ask to the rest of the team if that proposal can be done and how much it would cost. Whatever they say “yes” or “no”, the director has to tell back the project owner what he/she have decided.
 
 Whenever there is an error, or something that was proposed have to change because it cannot be done, the error and the decisions taken to solve it have to be properly documented in a README text file. Those kind of changes are not needed to be approved by the Director of the Project, as they will be done by the Project Manager because it is his responsibility. 
 
 
-**10. Configuration Items**
+**10. CONFIGURATION ITEMS**
 
 Every configuration item of the project is an artefact which corresponds to a Maven module of a Maven project. Every iteration of the project has its Maven module, which includes the version of the product implemented in that iteration, the documentation, a README text file, the diagrams of the project, the defined processes, the pom.xml file.
 
