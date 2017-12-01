@@ -1,20 +1,3 @@
-**Daily Scrum Meeting:**
-1. What did you do yesterday?
-2. What will you do today?
-3. Is everything running okay.
-
-
-**Sprint Planning Meeting:**
-Meeting to choose the elements from the product backlog and commit it.
-
-
-**Sprint retrospective meeting:**
-During a period of a sprint we discuss about what is ok and what is not ok in the project.
-
-
-**Sprint review meeting:**
-The team shows what has been done during the period of a sprint (between 1 and 4 weeks).
-
 
 **Meeting 22/11/17:**
 
