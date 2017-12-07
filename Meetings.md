@@ -89,3 +89,15 @@ Assistance:
 In this meeting we edited the Configuration Management Plan, including the different versions that our project will have and how the required changes by the Product Owner are approved.  
 We also dealt with some problems related to Maven and Github. 
 
+
+**Meeting 07/12/17 18:00**
+
+Assistance: 
+
+* Moisés Crespo 
+* Amanda Sánchez 
+* Fernando Vallejo 
+* Fernando Velasco
+
+The goal of this meeting is to review the progress of the project. 
+Some minor errors found has been solved. 
