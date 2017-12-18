@@ -101,3 +101,15 @@ Assistance:
 
 The goal of this meeting is to review the progress of the project. 
 Some minor errors found has been solved. 
+
+
+**Meeting 18/12/17 16:00*
+
+Assistance:
+
+* Moisés Crespo
+* Amanda Sánchez
+* Fernando Vallejo
+* Fernando Velasco
+
+The goal of this meeting is to
