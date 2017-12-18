@@ -112,4 +112,4 @@ Assistance:
 * Fernando Vallejo
 * Fernando Velasco
 
-The goal of this meeting is to implement some diagrams.
+The goal of this meeting is to implement some diagrams, we have been working with Junit in the testing of the project and we have defined a maintenance plan while we implement it.
