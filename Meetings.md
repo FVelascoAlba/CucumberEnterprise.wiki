@@ -112,4 +112,4 @@ Assistance:
 * Fernando Vallejo
 * Fernando Velasco
 
-The goal of this meeting is to
+The goal of this meeting is to implement some diagrams.
