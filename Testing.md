@@ -66,3 +66,6 @@ The test cases implemented for _MC/MD Coverage_ are the following:
 
 
 
+Taking a look into the reports generated we can see that the coverage achieved in the main classes (we don't take into account the interfaces) is significativelly high. 
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/Coverage.png)
+
