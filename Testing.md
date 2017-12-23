@@ -1,4 +1,4 @@
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/Test_Cases.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/Tests.png)
 
 In order to achieve the maximum possible coverage, we have been asked to perform several tests so we make sure that our implemented system works properly. 
 
@@ -9,10 +9,10 @@ You can check the test suites, the test values, the test cases we have implement
 [https://drive.google.com/open?id=17SD566oOwFpqDhZE9dHc71Bjspdig_ZHR7TMh7Ukm2s](https://drive.google.com/open?id=17SD566oOwFpqDhZE9dHc71Bjspdig_ZHR7TMh7Ukm2s)
 
 The test cases implemented for _Decision Coverage_ are the following:
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/DecAddSong.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/DecAddSong.png)
 
 The test cases implemented for _MC/MD Coverage_ are the following: 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/MCMDAddSong.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/MCMDAddSong.png)
 
 
 The second method we have test is _Create User_, located in the class Client. 
@@ -22,10 +22,10 @@ You can check the test suites, the test values, the test cases we have implement
 [https://drive.google.com/open?id=1R3SEjytHduEFLjheQ1Eiq8JmUTNJikQ2NfK6_XzLLAM](https://drive.google.com/open?id=1R3SEjytHduEFLjheQ1Eiq8JmUTNJikQ2NfK6_XzLLAM)
 
 The test cases implemented for _Decision Coverage_ are the following:
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/DecCreateUser.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/DecCreateUser.png)
 
 The test cases implemented for _MC/MD Coverage_ are the following: 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/MCMDCreateUser.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/MCMDCreateUser.png)
 
 
 The third method we have test is _Playback Album_, located in the class Client. 
@@ -35,11 +35,9 @@ You can check the test suites, the test values, the test cases we have implement
 [https://drive.google.com/open?id=1KMmdXUkYtX45cHunukGIt2VkziyEU1Ze9rydiO04kLU](https://drive.google.com/open?id=1KMmdXUkYtX45cHunukGIt2VkziyEU1Ze9rydiO04kLU)
 
 The test cases implemented for _Decision Coverage_ are the following:
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/DecPlayback.png)
-
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/DecPlayback.png)
 The test cases implemented for _MC/MD Coverage_ are the following: 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/MCMDPlayback.png)
-
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/MCMDPlayback.png)
 
 The fourth method we have test is _Purchase Album_, located in the class Server. 
 An album can be purchased only if the user and the album are not null, if the album exists and if the user has the enough money to pay the album.
@@ -48,24 +46,10 @@ You can check the test suites, the test values, the test cases we have implement
 [https://drive.google.com/open?id=1v9cOgDgMyDipEWR253CN4wPrNIDwbR0P_hRHK47PWOg](https://drive.google.com/open?id=1v9cOgDgMyDipEWR253CN4wPrNIDwbR0P_hRHK47PWOg)
 
 The test cases implemented for _Decision Coverage_ are the following:
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/DCPurchaseAlbum.png)
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/DCPurchaseAlbum.png)
 
 The test cases implemented for _MC/MD Coverage_ are the following: 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/MCMDPurchaseAlbum.png)
-
-
-The fourth method we have test is _Purchase Album_, located in the class Server. 
-An album can be purchased only if the user and the album are not null, if the album exists and if the user has the enough money to pay the album.
-
-You can check the test suites, the test values, the test cases we have implemented, etc. in the next link: 
-[https://drive.google.com/open?id=1v9cOgDgMyDipEWR253CN4wPrNIDwbR0P_hRHK47PWOg](https://drive.google.com/open?id=1v9cOgDgMyDipEWR253CN4wPrNIDwbR0P_hRHK47PWOg)
-
-The test cases implemented for _Decision Coverage_ are the following:
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/DCPurchaseAlbum.png)
-
-The test cases implemented for _MC/MD Coverage_ are the following: 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/MCMDPurchaseAlbum.png)
-
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/MCMDPurchaseAlbum.png)
 
 
 The fifth method we have test is _Send Message_, located in the class Server. 
@@ -75,11 +59,9 @@ You can check the test suites, the test values, the test cases we have implement
 [https://drive.google.com/open?id=1o_ixUPUiZZwkxsRGvPV_lRF36SS2SzL07MGQBcHfkzo](https://drive.google.com/open?id=1o_ixUPUiZZwkxsRGvPV_lRF36SS2SzL07MGQBcHfkzo)
 
 The test cases implemented for _Decision Coverage_ are the following:
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/DecSendMessage.png)
-
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/DecSendMessage.png)
 The test cases implemented for _MC/MD Coverage_ are the following: 
-![](https://github.com/Velaskus/CucumberEnterprise/blob/Testing/MCMDSendMessage.png)
-
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/MCMDSendMessage.png)
 
 
 
