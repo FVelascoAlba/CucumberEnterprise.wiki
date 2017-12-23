@@ -9,3 +9,5 @@ Report before maintenance:
 
 Report after maintenance:
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/PMD-After.png)
+
+As we can see all the errors detected in the PMD report have been fixed.
