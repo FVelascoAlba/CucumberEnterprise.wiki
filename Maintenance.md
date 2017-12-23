@@ -19,6 +19,9 @@ Report after maintenance:
 As we can see all the errors detected in the PMD report have been fixed.
 
 
+
+
+
 **_CHECKSTYLE REPORT_**
 
 In the Checkstyle report we have found errors in all the classes of our projects. As there were so many errors, it's no possible to review each one. 
