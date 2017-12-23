@@ -1,5 +1,5 @@
 ## **IMPORTANT**
-You can find the code related to the maintenance phase in the master branch
+_You can find the code related to the maintenance phase in the master branch_
 _____________________________________________________________________________________________________________________
 
 The goal of the maintenance phase is to correct the bugs and errors detected. As we didn't find any error nor failure in the testing phase, we only had to fix the problems found thanks to PMD, FindBugs and CheckStyle report.  
@@ -9,9 +9,35 @@ The goal of the maintenance phase is to correct the bugs and errors detected. As
 In the PMD report we only found errors in the classes Client, Server and Purchase Interface. The errors were related to nested conditional statements and some imports which were not needed. 
 
 Report before maintenance:
+
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/PMD-Before.png)
 
 Report after maintenance:
+
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/PMD-After.png)
 
 As we can see all the errors detected in the PMD report have been fixed.
+
+
+**_CHECKSTYLE REPORT_**
+
+In the Checkstyle report we have found errors in all the classes of our projects. As there were so many errors, it's no possible to review each one. 
+
+General report before maintenance:
+
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/CheckStyle-Before.png)
+
+
+General report after maintenance: 
+
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/CheckStyle-After.png)
+
+
+In the following part of the report we can see the number of errors in each class before the maintenance: 
+
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/CS-Before.png)
+
+
+After the maintenance, we have fixed 411 errors:
+
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/CS-After.png)
