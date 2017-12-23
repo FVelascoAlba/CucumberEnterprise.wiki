@@ -1,7 +1,11 @@
+The goal of the maintenance phase is to correct the bugs and errors detected. As we didn't find any error nor failure in the testing phase, we only had to fix the problems found thanks to PMD, FindBugs and CheckStyle report.  
+
 **_PMD REPORT_**
 
-Before:
+In the PMD report we only found errors in the classes Client, Server and Purchase Interface. The errors were related to nested conditional statements and some imports which were not needed. 
+
+Report before maintenance:
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/PMD-Before.png)
 
-After:
+Report after maintenance:
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/PMD-After.png)
