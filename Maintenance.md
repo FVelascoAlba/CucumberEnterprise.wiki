@@ -1,6 +1,6 @@
 ## **IMPORTANT**
 You can find the code related to the maintenance phase in the master branch
-
+_____________________________________________________________________________________________________________________
 
 The goal of the maintenance phase is to correct the bugs and errors detected. As we didn't find any error nor failure in the testing phase, we only had to fix the problems found thanks to PMD, FindBugs and CheckStyle report.  
 
