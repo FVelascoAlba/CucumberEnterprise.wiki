@@ -44,3 +44,22 @@ In the following part of the report we can see the number of errors in each clas
 After the maintenance, we have fixed 411 errors:
 
 ![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/CS-After.png)
+
+**_FINDBUGS REPORT_**
+
+In the FindBugs report we have found errors in just 4 classes of the project: Album, BrokerDB, Song and User.
+
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/FindBugs1-Before.png)
+
+As we can see in the following image, the errors in User, Album and Song are mainly based on the implementation of the method equals(), as there exists one in the super class Object it have to be also overriden, this also happens with the method HashCode() that implies other error so we have to implement it.
+
+Report before maintenance:
+
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/FindBugs2-Before.png)
+
+There was also 2 errors in BrokerDB, one related to an useless variable, solved just deleting it.
+
+Report after maintenance:
+
+![](https://github.com/Velaskus/CucumberEnterprise/blob/Resources/FindBugs-After.png)
+
